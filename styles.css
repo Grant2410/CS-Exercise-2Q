@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  background: lightcoral;
+  padding: 20px;
+}
+
+nav {
+  background: lightblue;
+  padding: 15px;
+}
+section {
+  background: lightyellow;
+  width: 50%;
+  float: left;
+  
+}
+
+aside {
+  background: lightgray;
+  width: 50%;
+  float: left;
+  height: 245px;
+}
+
+footer {
+  clear: both;
+  background: peachpuff;
+  padding: 20px;
+}
+article{
+  background:violet;
+}
+#heading{
+  background:lightcoral;
+}
